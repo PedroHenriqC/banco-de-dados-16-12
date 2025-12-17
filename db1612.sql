@@ -275,10 +275,280 @@ INSERT INTO funcionario (codFuncionario, nomeFuncionario, email, dataContratacao
 INSERT INTO funcionario (codFuncionario, nomeFuncionario, email, dataContratacao, codCampus, codCargo) VALUES (14, 'Ricardo Nunes', 'ricardo@uni.com', '2019-01-25', 7, 13);
 INSERT INTO funcionario (codFuncionario, nomeFuncionario, email, dataContratacao, codCampus, codCargo) VALUES (15, 'Julio Martins', 'julio@uni.com', '2021-06-06', 12, 15);
 
+
+
+
+
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (1, 'Sistemas de Informacao', '3000', 5);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (2, 'Engenharia Civil', '3600', 12);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (3, 'Administracao', '3200', 1);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (4, 'Direito', '4000', 9);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (5, 'Enfermagem', '4200', 3);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (6, 'Pedagogia', '3400', 14);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (7, 'Arquitetura e Urbanismo', '3800', 4);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (8, 'Matematica', '3000', 2);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (9, 'Historia', '2800', 11);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (10, 'Fisica', '3200', 6);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (11, 'Quimica', '3000', 15);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (12, 'Biologia', '3000', 8);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (13, 'Economia', '3000', 10);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (14, 'Contabilidade', '2800', 7);
+INSERT INTO curso (codCurso, nomeCurso, cargaHoraria, codDepartamento) VALUES (15, 'Letras', '2600', 13);
+
+
+
+
+
+
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (1, 'Algoritmos', 80, 5);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (2, 'Calculo I', 80, 12);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (3, 'Contabilidade Basica', 60, 1);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (4, 'Direito Constitucional', 80, 9);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (5, 'Fundamentos Enfermagem', 100, 3);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (6, 'Didatica', 60, 14);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (7, 'Desenho Tecnico', 80, 4);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (8, 'Algebra Linear', 80, 2);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (9, 'Historia Antiga', 60, 11);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (10, 'Fisica Geral', 80, 6);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (11, 'Quimica Organica', 80, 15);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (12, 'Biologia Celular', 60, 8);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (13, 'Macroeconomia', 60, 10);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (14, 'Custos Empresariais', 60, 7);
+INSERT INTO disciplina (codDisciplina, nomeDisciplina, cargaHoraria, codCurso) VALUES (15, 'Literatura Brasileira', 60, 13);
+
+
+
+
+
+
+
+
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (1, '1', 2023, 5, 9, 12);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (2, '2', 2022, 11, 3, 7);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (3, '1', 2024, 2, 14, 9);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (4, '2', 2021, 8, 5, 13);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (5, '1', 2020, 14, 11, 2);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (6, '2', 2023, 3, 1, 10);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (7, '1', 2022, 9, 6, 15);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (8, '2', 2024, 12, 4, 1);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (9, '1', 2021, 6, 10, 14);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (10, '2', 2020, 15, 2, 8);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (11, '1', 2023, 1, 13, 6);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (12, '2', 2022, 10, 7, 4);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (13, '1', 2024, 4, 15, 11);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (14, '2', 2021, 7, 8, 5);
+INSERT INTO turma (codTurma, semestre, ano, codDisciplina, codProfessor, codSala) VALUES (15, '1', 2020, 13, 12, 3);
+
+
+
+
+
+
+
+
+
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (1, 6, 12, '2023-02-10', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (2, 11, 3, '2022-03-15', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (3, 1, 9, '2024-01-20', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (4, 9, 5, '2021-08-05', 'Concluida');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (5, 3, 14, '2020-02-18', 'Cancelada');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (6, 14, 2, '2023-07-01', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (7, 2, 15, '2022-11-11', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (8, 10, 6, '2024-04-09', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (9, 5, 1, '2021-09-17', 'Concluida');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (10, 13, 8, '2020-12-12', 'Cancelada');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (11, 7, 4, '2023-03-03', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (12, 4, 10, '2022-06-06', 'Concluida');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (13, 15, 7, '2024-05-05', 'Ativa');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (14, 8, 11, '2021-01-25', 'Concluida');
+INSERT INTO matricula (codMatricula, codAluno, codTurma, dataMatricula, statusMatricula) VALUES (15, 12, 13, '2020-10-20', 'Cancelada');
+
+
+
+
+
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (1, 6, 8.50, 85.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (2, 11, 6.80, 75.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (3, 1, 9.20, 92.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (4, 9, 5.40, 68.00, 'Reprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (5, 3, 4.90, 60.00, 'Reprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (6, 14, 7.30, 80.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (7, 2, 8.00, 88.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (8, 10, 6.20, 70.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (9, 5, 5.00, 65.00, 'Reprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (10, 13, 9.50, 95.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (11, 7, 7.00, 78.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (12, 4, 6.00, 72.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (13, 15, 4.50, 58.00, 'Reprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (14, 8, 8.70, 90.00, 'Aprovado');
+INSERT INTO historicoNota (codHistoricoNota, codMatricula, nota, frequencia, situacao) VALUES (15, 12, 6.40, 74.00, 'Aprovado');
+
+
+
+/*questão 1*/
+select nomeProfessor, email, dataCadastro from professor order by dataCadastro asc;
+
+/*questão 2*/
+select nomeAluno from aluno where dataNascimento > '2005-01-01';
+
+/*questão 3*/
+select nomeCurso,cargaHoraria  from curso order by cargaHoraria desc;
+
+/*questão 4*/
+select *from sala where not codCampus = 4;
+
+/*questão 5*/
+select nomeProfessor from professor where email is null;
+
+/*questão 6*/
+select codMatricula from historicoNota where nota > 8.5;
+
+/*questão 7*/
+select nomeCurso, cargaHoraria from curso where cargaHoraria between 80 and 120;
+
+/*questão 8*/
+select nomeFuncionario, email from funcionario where codCargo in (1,3,5);
+
+/*questão 9*/
+select nomeProfessor from professor where nomeProfessor like 'a%';
+
+/*questão 10*/
+select nomeAluno from aluno where dataNascimento not between '2000-01-01' and '2004-12-31';
+
+/*questão 11*/
+select nomeDisciplina from disciplina where nomeDisciplina like '%básica%';
+
+/*questão 12*/
+/*adicionando coluna salario na tabela funcionario*/
+alter table funcionario add column salarioFuncionario decimal(10,2);
+
+/*preenchendo os valores na coluna de salario para fazer o exercicio*/
+
+update funcionario set salarioFuncionario = 5000.00 where codFuncionario = 1;
+update funcionario set salarioFuncionario = 4200.00 where codFuncionario = 2;
+update funcionario set salarioFuncionario = 3800.00 where codFuncionario = 3;
+update funcionario set salarioFuncionario = 4500.00 where codFuncionario = 4;
+update funcionario set salarioFuncionario = 5200.00 where codFuncionario = 5;
+update funcionario set salarioFuncionario = 3100.00 where codFuncionario = 6;
+update funcionario set salarioFuncionario = 2800.00 where codFuncionario = 7;
+update funcionario set salarioFuncionario = 4000.00 where codFuncionario = 8;
+update funcionario set salarioFuncionario = 3600.00 where codFuncionario = 9;
+update funcionario set salarioFuncionario = 4800.00 where codFuncionario = 10;
+update funcionario set salarioFuncionario = 2600.00 where codFuncionario = 11;
+update funcionario set salarioFuncionario = 5500.00 where codFuncionario = 12;
+update funcionario set salarioFuncionario = 2400.00 where codFuncionario = 13;
+update funcionario set salarioFuncionario = 3000.00 where codFuncionario = 14;
+update funcionario set salarioFuncionario = 2700.00 where codFuncionario = 15;
+
+/*executando o exercicio da questão 12*/
+select nomeFuncionario from funcionario where salarioFuncionario = 5000.00;
+
+/*questão 13*/
+
+select nomeProfessor from professor where nomeProfessor like '%a';
+
+/*questão 14*/
+/*adicionando coluna email na tabela aluno*/
+alter table aluno add column emailAluno varchar(45);
+
+/*preenchendo os valores na coluna de email para fazer o exercicio*/
+
+update aluno set emailAluno = 'JoaoSilva@email.com' where codAluno = 1;
+update aluno set emailAluno = 'MariaSantos@email.com' where codAluno = 2;
+update aluno set emailAluno = 'PedroLima@email.com' where codAluno = 3;
+update aluno set emailAluno = 'AnaCosta@email.com' where codAluno = 4;
+update aluno set emailAluno = 'LucasRocha@email.com' where codAluno = 5;
+update aluno set emailAluno = 'JulianaAlves@email.com' where codAluno = 6;
+update aluno set emailAluno = 'RafaelPires@email.com' where codAluno = 7;
+update aluno set emailAluno = 'FernandaNunes@email.com' where codAluno = 8;
+update aluno set emailAluno = 'BrunoTexeira@email.com' where codAluno = 9;
+update aluno set emailAluno = 'PatriciaMelo@email.com' where codAluno = 10;
+update aluno set emailAluno = 'DiegoMartins@email.com' where codAluno = 11;
+update aluno set emailAluno = 'CamilaRios@email.com' where codAluno = 12;
+update aluno set emailAluno = 'EduardoFaria@email.com' where codAluno = 13;
+update aluno set emailAluno = 'SandraLopes@email.com' where codAluno = 14;
+update aluno set emailAluno = 'RicardoNunes@email.com' where codAluno = 15;
+
+/*executando o exercicio da questão 14*/
+select nomeAluno, emailAluno, dataNascimento from aluno where dataNascimento = '2003-05-15';
+
+/*questão 15*/
+select nomeDepartamento from departamento where nomeDepartamento like 'engenharia%' and codCampus = 1;
+
+/*questão 16*/
+select nomeCargo from cargo order by nomeCargo desc;
+
+/*questão 17*/
+select * from turma where codSala in (10,20);
+
+/*questão 18*/
+select * from campus where codCampus in (2,5);
+
+/*questão 19*/
+select nomeAluno from aluno where nomeAluno like '_____';
+
+/*questão 20*/
+select nota from historicoNota where nota between 5.0 and 7.0 order by nota asc;
+
+
+/*questão 21*/
+select aluno.nomeAluno as 'Nome do aluno', campus.nomeCampus as 'Nome do campus' from aluno inner join campus on aluno.codCampus = campus.codCampus;
+
+/*questão 22*/
+select professor.nomeProfessor as 'Nome do Professor', departamento.nomeDepartamento as 'Departamento' from professor inner join departamento on professor.codDepartamento = departamento.codDepartamento;
+
+/*questão 23*/
+select curso.nomeCurso as 'Nome do Curso', disciplina.nomeDisciplina as 'Nome da Disciplina' from curso inner join disciplina on curso.codCurso = disciplina.codCurso;
+
+/*questão 24*/
+select disciplina.nomeDisciplina as 'Nome da Disciplina', professor.nomeProfessor as 'Nome do Professor', sala.numeroSala as 'Numero da Sala' from turma inner join disciplina on turma.codDisciplina = disciplina.codDisciplina inner join professor on turma.codProfessor = professor.codProfessor inner join sala on turma.codSala = sala.codSala;
+
+/*questão 25*/
+select aluno.nomeAluno as 'Nome do Aluno', disciplina.nomeDisciplina as 'Nome da Disciplina', historicoNota.nota from aluno inner join matricula on aluno.codAluno = matricula.codAluno inner join historicoNota on matricula.codMatricula = historicoNota.codMatricula inner join turma on matricula.codTurma = turma.codTurma inner join disciplina on turma.codDisciplina = disciplina.codDisciplina;
+
+/*questão 26*/
+select funcionario.nomeFuncionario as 'Nome do Funcionario', funcionario.codCargo'código do Cargo', campus.endereco 'Endereço do Campus' from funcionario inner join campus on funcionario.codCampus = campus.codCampus;
+
+/*questão 27*/
+select curso.nomeCurso as 'Nome do Curso', disciplina.nomeDisciplina as 'Nome da Disciplina' from curso left join disciplina on curso.codCurso = disciplina.codCurso;
+
+/*questão 28*/
+select professor.nomeProfessor as 'Nome do Professor', turma.codTurma as 'Código da Turma' from professor left join turma on professor.codProfessor = turma.codProfessor;
+
+/*questão 29*/
+select departamento.nomeDepartamento as 'Nome do Departamento', professor.nomeProfessor as 'Nome do Professor' from professor right join departamento on professor.codDepartamento = departamento.codDepartamento;
+
+/*questão 30*/
+select aluno.nomeAluno as 'Nome do Aluno', matricula.codTurma as 'Código da Turma' from aluno left join matricula on aluno.codAluno = matricula.codAluno;
+
+/*questão 31*/
+select campus.nomeCampus as 'Nome do Campus', professor.nomeProfessor as 'Nome do Professor', sala.numeroSala as 'Numero da Sala' from campus inner join sala on campus.codCampus = sala.codCampus inner join turma on sala.codSala = turma.codSala inner join professor on turma.codProfessor = professor.codProfessor;
+
+/*questão 32*/
+select funcionario.nomeFuncionario as 'Nome do Funcionario', campus.nomeCampus as 'Nome do Campus' from funcionario left join campus on funcionario.codCampus = campus.codCampus;
+
+/*questão 33*/
+select disciplina.nomeDisciplina as 'Nome da Disciplina', departamento.nomeDepartamento as 'Nome do Departamento' from disciplina inner join curso on disciplina.codCurso = curso.codCurso inner join departamento on curso.codDepartamento = departamento.codDepartamento;
+
+/*questão 34*/
+select curso.nomeCurso as 'Nome do Curso', professor.nomeProfessor as 'Nome do Professor' from curso inner join disciplina on curso.codCurso = disciplina.codCurso inner join turma on disciplina.codDisciplina = turma.codDisciplina inner join professor on turma.codProfessor = professor.codProfessor;
+
+/*questão 35*/
+select aluno.nomeAluno as 'Nome do Aluno', departamento.nomeDepartamento as 'Nome do Departamento' from aluno inner join matricula on aluno.codAluno = matricula.codAluno inner join turma on matricula.codTurma = turma.codTurma inner join disciplina on turma.codDisciplina = disciplina.codDisciplina inner join curso on disciplina.codCurso = curso.codCurso inner join departamento on curso.codDepartamento = departamento.codDepartamento;
+
+/*questão 36*/
+select funcionario.nomeFuncionario as 'Nome do Aluno', cargo.descricaoCargo as 'Descrição do Cargo' from funcionario inner join cargo on funcionario.codCargo = cargo.codCargo;
+
+/*questão 37*/
+select sala.numeroSala as 'Numero da Sala' from sala inner join campus on sala.codCampus = campus.codCampus inner join departamento on campus.codCampus = departamento.codCampus where departamento.codDepartamento = 5;
+
+
 /*parei aqui*/
+select*from historicoNota;
+describe aluno;
 delete from campus;
 SET SQL_SAFE_UPDATES = 0;
-select*from campus;
+
 
 
 
