@@ -542,12 +542,82 @@ select funcionario.nomeFuncionario as 'Nome do Aluno', cargo.descricaoCargo as '
 /*questão 37*/
 select sala.numeroSala as 'Numero da Sala' from sala inner join campus on sala.codCampus = campus.codCampus inner join departamento on campus.codCampus = departamento.codCampus where departamento.codDepartamento = 5;
 
+/*questão 38*/
+select aluno.nomeAluno as 'Nome do Aluno', disciplina.nomeDisciplina as 'Nome da Disciplina', historicoNota.nota  from aluno inner join matricula on aluno.codAluno = matricula.codAluno inner join historicoNota on matricula.codMatricula = historicoNota.codMatricula inner join turma on matricula.codTurma = turma.codTurma inner join disciplina on turma.codDisciplina = disciplina.codDisciplina where historicoNota.nota < 6.0;
+
+/*questão 39*/
+select professor.nomeProfessor as 'Nome do Professor', campus.nomeCampus as 'Nome do Campus' from professor inner join departamento on professor.codDepartamento = departamento.codDepartamento inner join campus on departamento.codCampus = campus.codCampus;
+
+/*questão 40*/
+select funcionario.nomeFuncionario as 'Nome do Funcionario', campus.nomeCampus as 'Nome do Campus' from funcionario inner join cargo on funcionario.codCargo = cargo.codCargo inner join campus on funcionario.codCampus = campus.codCampus where cargo.nomeCargo = 'coordenador';
+
+/*questão 41*/
+insert into professor (nomeProfessor, email, dataCadastro, codDepartamento) values ('joao silva', 'joao.silva@email.com', '2025-01-10', 4);
+
+/*questão 42*/
+insert into curso (nomeCurso, cargaHoraria, codDepartamento) values ('análise de dados', 360, 2);
+
+/*questão 43*/
+update aluno set emailAluno = 'novoemail12@email.com' where codAluno = 12;
+
+/*questão 44*/
+update funcionario set salarioFuncionario = salarioFuncionario * 1.15 where codCargo = 1;
+
+/*questão 45*/
+delete from funcionario where codFuncionario = 7;
+
+/*questão 46*/
+insert into campus (nomeCampus, endereco, telefone) values ('globaltech virtual', 'plataforma online', '3297399-8518');
+
+/*questão 47*/
+update aluno set codCampus = 16 where codAluno = 25;
+
+/*questão 48*/
+update campus set telefone = '0000-0000' where nomeCampus like '%norte%';
+
+/*questão 49*/
+/*Colocando a coluna dataTermino na tabela turma*/
+alter table turma add dataTermino date;
+
+/*Colocando valores na coluna dataTermino*/
+update turma set dataTermino = '2021-12-10' where codTurma = 1;
+update turma set dataTermino = '2021-12-15' where codTurma = 2;
+update turma set dataTermino = '2022-06-20' where codTurma = 3;
+update turma set dataTermino = '2022-12-05' where codTurma = 4;
+update turma set dataTermino = '2022-07-01' where codTurma = 5;
+update turma set dataTermino = '2022-12-18' where codTurma = 6;
+update turma set dataTermino = '2023-06-30' where codTurma = 7;
+update turma set dataTermino = '2023-12-20' where codTurma = 8;
+update turma set dataTermino = '2023-06-25' where codTurma = 9;
+update turma set dataTermino = '2023-12-10' where codTurma = 10;
+update turma set dataTermino = '2024-06-30' where codTurma = 11;
+update turma set dataTermino = '2024-12-15' where codTurma = 12;
+update turma set dataTermino = '2024-06-28' where codTurma = 13;
+update turma set dataTermino = '2024-12-18' where codTurma = 14;
+update turma set dataTermino = '2025-06-30' where codTurma = 15;
+
+/*Apagando valores para executar o exercicio*/
+
+delete from historicoNota where codMatricula in (select codMatricula from matricula where codTurma in (select codTurma from turma where dataTermino < '2023-01-01'));
+
+
+delete from matricula where codTurma in (select codTurma from turma where dataTermino < '2023-01-01');
+
+
+delete from turma where dataTermino < '2023-01-01';
+
+/*questão 50*/
+delete from disciplina where codCurso is null;
+
+
 
 /*parei aqui*/
-select*from historicoNota;
-describe aluno;
+select*from a;
+describe historicoNota;
 delete from campus;
+show tables;
 SET SQL_SAFE_UPDATES = 0;
+use DB1612;
 
 
 
